@@ -1,4 +1,4 @@
-![image](https://github.com/vmoss1/TechTrist/assets/142066227/ab0481fd-3300-43ec-b15f-687440747461)
+![image](https://github.com/vmoss1/TechTrist/assets/142066227/993bf809-7216-4c52-8b1d-ea4590b97c94)
 
 ## `users`
 
@@ -11,6 +11,17 @@
 | firstName   | varchar   | not null              |
 | lastName    | varchar   | not null              |
 | profilePicture | string | not null              |
+
+## 'followers'
+
+| column name | data type | details               |
+| ----------- | --------- | --------------------- |
+| id          | integer   | not null, primary key |
+| followerId  | integer   | not null, unique      |
+| followingId | integer   | not null              |
+
+- `followerId` references `users` table
+- `followingId` references `users` table
 
 ## `boards`
 
