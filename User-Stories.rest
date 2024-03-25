@@ -1,0 +1,63 @@
+
+1. Pins
+
+Creating Pins:
+
+   As a logged-in user, I want to post new pins to my boards.
+   When I'm on the "/new-pin" page, I can upload an image and add a description to create a new pin.
+   So that I can share my interests and ideas with my friends.
+
+
+Viewing Pins:
+
+  As a logged-in or logged-out user, I want to view a selection of the most recent pins.
+  When I'm on the "/pins" page, I can see the ten most recently posted pins.
+  So that I can discover new ideas and inspirations.
+
+
+Viewing Specific Pin:
+
+  As a logged-in or logged-out user, I want to view a specific pin and its associated comments and likes.
+  When I'm on the "/pins/:id" page, I can see the content of the pin, as well as the associated comments and likes.
+  So that I can interact with the content and engage with the community.
+
+
+Updating Pins:
+
+  As a logged-in user, I want to edit my pins by clicking an Edit button associated with the pin.
+  When I'm on the "/pins", "/pins/:id", or "/users/:id/pins" pages, I can click "Edit" to make permanent changes to my pins.
+  So that I can correct any mistakes or update the information as needed.
+
+
+Deleting Pins:
+
+  As a logged-in user, I want to delete my pins by clicking a Delete button associated with the pin.
+  When I'm on the "/pins", "/pins/:id", or "/users/:id/pins" pages, I can click "Delete" to permanently remove a pin.
+  So that I can manage my content and remove any pins I no longer want to share.
+
+2. Boards
+
+
+Creating Boards:
+
+  As a logged-in user, I want to create new boards to organize my pins.
+  When I'm on the "/new-board" page, I can enter a name and description to create a new board.
+  So that I can categorize and organize my pins based on different themes or interests.
+
+Viewing Boards:
+
+  As a logged-in or logged-out user, I want to view a selection of the most recent boards.
+  When I'm on the "/boards" page, I can see the ten most recently created boards.
+  So that I can explore different collections and topics curated by other users.
+
+Updating Boards:
+
+  As a logged-in user, I want to edit my boards by clicking an Edit button associated with the board.
+  When I'm on the "/boards", "/boards/:id", I can click "Edit" to make permanent changes to my pins.
+  So that I can correct any mistakes or update the information as needed.
+
+Deleting Boards:
+
+  As a logged-in user, I want to delete my boards by clicking a Delete button associated with the board.
+  When I'm on the "/boards/:id" page, I can click "Delete" to permanently remove a board.
+  So that I can manage my content and remove any boards I no longer want to share.
