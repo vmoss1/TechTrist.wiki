@@ -1,4 +1,4 @@
-![image](https://github.com/vmoss1/TechTrist/assets/142066227/993bf809-7216-4c52-8b1d-ea4590b97c94)
+![image](https://github.com/vmoss1/TechTrist/assets/142066227/70fb1df6-c7e3-4ecb-9348-c29912f14923)
 
 ## `users`
 
@@ -72,7 +72,7 @@
 - `userId` references `users` table
 - `pinId` references `pins` table
 
-## `likes`
+## `favorites`
 
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
