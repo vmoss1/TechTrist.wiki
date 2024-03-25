@@ -9,8 +9,9 @@ Logged-in users can create, view, edit, and delete pins.
 3. Comments - CRD
 Logged-in users can comment on other user pins
 
-4. Likes - CRD
-Logged-in users can like and unlike posts
+4. Favorites - CRD
+Logged-in users should be able to see all their favorite pins
+Logged-in users should be able to favorite and unfavorite pins
 
 Bonus Features
 
