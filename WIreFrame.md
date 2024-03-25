@@ -6,6 +6,7 @@
 
 ![image](https://github.com/vmoss1/TechTrist/assets/142066227/75fc6946-28b1-4f79-aa1f-7bb3b3c0d1ed)
 
+![image](https://github.com/vmoss1/TechTrist/assets/142066227/a831ad8e-aece-4f20-842f-368fa38740b7)
 
 ![image](https://github.com/vmoss1/TechTrist/assets/142066227/e1ba09f2-2ea6-479d-aec2-37c65a16444f)
 
