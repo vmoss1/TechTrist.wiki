@@ -13,9 +13,6 @@ Logged-in users can comment on other user pins
 Logged-in users can follow and unfollow other users.
 Logged-in users can view their followers and who they follow.
 
-4. Favorites
-Logged-in users should be able to see all their favorite pins
-Logged-in users should be able to favorite and unfavorite pins
 
 Bonus Features
 
